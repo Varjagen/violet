@@ -1,0 +1,19 @@
+{
+  "name": "plagues-call-vtt",
+  "version": "8.11.0",
+  "private": true,
+  "description": "Burrows and Badgers / The Plague's Call - a single-page peer-to-peer virtual tabletop. app.js (JSX) compiles to app.compiled.js, which is what the browser and GitHub Pages serve.",
+  "scripts": {
+    "build": "bash build.sh",
+    "postinstall": "chmod +x build.sh || true",
+    "serve": "python3 -m http.server 8080",
+    "test:security": "node tests/security-filter.test.js"
+  },
+  "devDependencies": {
+    "@babel/core": "^8.0.1",
+    "@babel/preset-react": "^8.0.1"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
